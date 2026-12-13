@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Book Shop</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>📚 My Book Shop</h1>
+    <p>Choose your favorite books!</p>
+    <p>Click on a book to select it.</p>
+
+    <div class="container">
+        <div class="row justify-content-center">
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('The Little Prince', 10)">
+                    <img src="71OZY035QKL._SL1500_.jpg" class="book-img">
+                    <h3>The Little Prince</h3>
+                    <p>Price: 10 DT</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('Harry Potter', 15)">
+                    <img src="harry-potter-l-ecole-des-sorciers-i105089.jpg" class="book-img">
+                    <h3>Harry Potter</h3>
+                    <p>Price: 15 DT</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('Treasure Island', 12)">
+                    <img src="91YuctKKlJL._SL1500_.jpg" class="book-img">
+                    <h3>Treasure Island</h3>
+                    <p>Price: 12 DT</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('Alice in Wonderland', 10)">
+                    <img src="b5659950a86fe0fa55878c3fe6ff91ee.jpg" class="book-img">
+                    <h3>Alice in Wonderland</h3>
+                    <p>Price: 10 DT</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('Kalila and Dimna', 20)">
+                    <img src="kalila-et-dimna-bilingue.jpg" class="book-img">
+                    <h3>Kalila and Dimna</h3>
+                    <p>Price: 20 DT</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card book p-3" onclick="selectBook('Beauty and the Beast', 12)">
+                    <img src="beauty-and-the-beast-live-action-s9xbg3gohcuh2car.jpg" class="book-img">
+                    <h3>Beauty and the Beast</h3>
+                    <p>Price: 12 DT</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container calculator">
+
+        <h1>📚 Book Price Calculator</h1>
+        <p>Select your book and calculate the price.</p>
+
+        <label>Book Name</label>
+        <input type="text" id="bookName" class="form-control" readonly>
+
+        <label>Price (DT)</label>
+        <input type="number" id="price" class="form-control" readonly>
+
+        <label>Quantity</label>
+        <input type="number" id="quantity" class="form-control" value="1" min="1">
+
+        <label>Discount (%)</label>
+        <input type="number" id="discount" class="form-control" value="0" min="0" max="100">
+
+        <button class="btn btn-primary w-100 mt-3" onclick="calculate()">
+            Calculate
+        </button>
+
+        <div class="result mt-3 p-3">
+
+            <h2>Result</h2>
+
+            <p>Total: <span id="total">0</span> DT</p>
+            <p>Reduction: <span id="reduction">0</span> DT</p>
+            <h3>Final Price: <span id="final">0</span> DT</h3>
+
+        </div>
+
+        <button class="btn btn-secondary w-100 mt-2" onclick="resetForm()">
+            Reset
+        </button>
+
+        <button class="btn btn-success w-100 mt-2" onclick="addToCart()">
+            Add to Cart 🛒
+        </button>
+
+        <div class="result mt-3 p-3">
+
+            <h2>🛒 My Shopping Cart</h2>
+
+            <ul id="cartList"></ul>
+
+            <h3>Cart Total: <span id="cartTotal">0</span> DT</h3>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

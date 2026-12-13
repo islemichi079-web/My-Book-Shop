@@ -1,0 +1,89 @@
+
+body {
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    color: purple;
+}
+
+.book {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #999;
+    transition: 0.4s;
+    cursor: pointer;
+}
+
+.book:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px #888;
+}
+
+.book-img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.book-img:hover {
+    transform: scale(1.08);
+}
+
+.book h3 {
+    margin-top: 15px;
+    color: purple;
+}
+
+.calculator {
+    background: white;
+    max-width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #999;
+}
+
+label {
+    display: block;
+    color: purple;
+    text-align: left;
+    margin-top: 12px;
+}
+
+.form-control:focus {
+    border-color: purple;
+    box-shadow: 0 0 5px #a855f7;
+}
+
+.btn-primary {
+    background: purple;
+    border-color: purple;
+}
+
+.btn-primary:hover {
+    background: #a855f7;
+    border-color: #a855f7;
+}
+
+.result {
+    background: #f3e8ff;
+    border-radius: 12px;
+}
+
+.result h3 {
+    color: purple;
+}
+
+@media (max-width: 600px) {
+    .book-img {
+        height: 220px;
+    }
+}
